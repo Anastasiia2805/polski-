@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Lekcja 13 - Ćwiczenie</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 40px;
+    background-color: #d9f2ff;
+    color: #1f3b57;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.block {
+    background: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #1f3b57;
+}
+
+select {
+    padding: 5px;
+    font-size: 15px;
+}
+
+.answer {
+    display: none;
+    margin-top: 8px;
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 2px solid #1f3b57;
+    background: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f3b57;
+    color: white;
+}
+
+.nav {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: white;
+    border: 2px solid #1f3b57;
+    color: #1f3b57;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Lekcja 13: Ćwiczenie</h1>
+
+<h2>Wstaw правильну форму</h2>
+
+<!-- UMIEĆ -->
+<div class="block">1. Ja ______ gotować.</div>
+<div class="block">2. Ty ______ pisać po polsku.</div>
+<div class="block">3. On ______ jeździć samochodem.</div>
+<div class="block">4. My ______ mówić po polsku.</div>
+<div class="block">5. Oni ______ szybko czytać.</div>
+
+<!-- WIEDZIEĆ -->
+<div class="block">6. Ja ______, gdzie jest sklep.</div>
+<div class="block">7. Ty ______, co to znaczy.</div>
+<div class="block">8. On ______, kiedy jest lekcja.</div>
+<div class="block">9. My ______, gdzie mieszkasz.</div>
+<div class="block">10. Oni ______, co robisz.</div>
+
+<!-- JEŚĆ -->
+<div class="block">11. Ja ______ śniadanie.</div>
+<div class="block">12. Ty ______ obiad.</div>
+<div class="block">13. On ______ pizzę.</div>
+<div class="block">14. My ______ zupę.</div>
+<div class="block">15. Oni ______ w restauracji.</div>
+
+<!-- ROZUMIEĆ -->
+<div class="block">16. Ja ______ tekst.</div>
+<div class="block">17. Ty ______ mnie.</div>
+<div class="block">18. On ______ zadanie.</div>
+<div class="block">19. My ______ film.</div>
+<div class="block">20. Oni ______ wszystko.</div>
+
+<br>
+
+<button onclick="showAnswers()">Pokaż odpowiedzi</button>
+
+<div class="nav">
+<a href="lesson13.html">← Назад</a>
+<a href="lesson15.html">Далі →</a>
+</div>
+
+<script>
+function showAnswers(){
+    alert(
+`ODPOWIEDZI:
+
+1 umiem
+2 umiesz
+3 umie
+4 umiemy
+5 umieją
+
+6 wiem
+7 wiesz
+8 wie
+9 wiemy
+10 wiedzą
+
+11 jem
+12 jesz
+13 je
+14 jemy
+15 jedzą
+
+16 rozumiem
+17 rozumiesz
+18 rozumie
+19 rozumiemy
+20 rozumieją`
+);
+}
+</script>
+
+</body>
+</html>

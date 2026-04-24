@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Lekcja - Ćwiczenie 20 zdań</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 40px;
+    background-color: #d9f2ff;
+    color: #1f3b57;
+}
+
+h1, h2 {
+    text-align: center;
+}
+
+.block {
+    background: white;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 2px solid #1f3b57;
+}
+
+select {
+    padding: 5px;
+    font-size: 15px;
+}
+
+.answer {
+    display: none;
+    margin-top: 8px;
+    color: green;
+    font-weight: bold;
+}
+
+button {
+    padding: 10px 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border: 2px solid #1f3b57;
+    background: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1f3b57;
+    color: white;
+}
+
+.nav {
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+
+a {
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: white;
+    border: 2px solid #1f3b57;
+    color: #1f3b57;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Lekcja: Ćwiczenie</h1>
+
+<h2>Wстав правильну форму (з підказкою)</h2>
+
+<div class="block">1. Ja ______ książkę (czytać).</div>
+<div class="block">2. Ty ______ Annę (znać).</div>
+<div class="block">3. On ______ piłkę (trzymać).</div>
+<div class="block">4. My ______ za spóźnienie (przepraszać).</div>
+<div class="block">5. Oni ______ muzyki (słuchać).</div>
+
+<div class="block">6. Ja ______ pokój (sprzątać).</div>
+<div class="block">7. Ty ______ w piłkę nożną (grać).</div>
+<div class="block">8. On ______ w Warszawie (mieszkać).</div>
+<div class="block">9. My ______ rano (biegać).</div>
+<div class="block">10. Oni ______ siebie (kochać).</div>
+
+<div class="block">11. Ja ______ film (oglądać).</div>
+<div class="block">12. Ty ______ piosenki (śpiewać).</div>
+<div class="block">13. On ______ w parku (biegać).</div>
+<div class="block">14. My ______ gry komputerowe (grać).</div>
+<div class="block">15. Oni ______ głośno (śpiewać).</div>
+
+<div class="block">16. Ja ______ mojego przyjaciela (kochać).</div>
+<div class="block">17. Ty ______ okno (trzymać).</div>
+<div class="block">18. On ______ swój pokój (sprzątać).</div>
+<div class="block">19. My ______ razem (mieszkać).</div>
+<div class="block">20. Oni ______ muzykę codziennie (słuchać).</div>
+
+<br>
+
+<button onclick="showAnswers()">Pokaż odpowiedzi</button>
+
+<div class="nav">
+<a href="lesson15.html">← Назад</a>
+<a href="lesson17.html">Далі →</a>
+</div>
+
+<script>
+function showAnswers(){
+    alert(
+`ODPOWIEDZI:
+
+1 czytam
+2 znasz
+3 trzyma
+4 przepraszamy
+5 słuchają
+
+6 sprzątam
+7 grasz
+8 mieszka
+9 biegamy
+10 kochają
+
+11 oglądam
+12 śpiewasz
+13 biega
+14 gramy
+15 śpiewają
+
+16 kocham
+17 trzymasz
+18 sprząta
+19 mieszkamy
+20 słuchają`
+);
+}
+</script>
+
+</body>
+</html>

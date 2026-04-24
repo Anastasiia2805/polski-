@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>Lekcja 9 - Ćwiczenie BYĆ</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 40px;
+            background-color: #fff9c4;
+            color: #3a3a3a;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .block {
+            background: white;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 2px solid #3a3a3a;
+        }
+
+        select {
+            padding: 5px;
+            font-size: 16px;
+        }
+
+        .answer {
+            display: none;
+            margin-top: 10px;
+            color: green;
+            font-weight: bold;
+        }
+
+        button {
+            padding: 10px 15px;
+            margin-top: 15px;
+            border-radius: 8px;
+            border: 2px solid #3a3a3a;
+            background: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #3a3a3a;
+            color: white;
+        }
+
+        .nav {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        a {
+            text-decoration: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            background: white;
+            border: 2px solid #3a3a3a;
+            color: #3a3a3a;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Lekcja 9: Ćwiczenie - BYĆ</h1>
+
+    <h2>Wstaw правильну форму</h2>
+
+    <div class="block">
+        1. Ja ______ studentem.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jestem</option>
+            <option>jest</option>
+            <option>jesteśmy</option>
+        </select>
+        <div class="answer">✔ jestem</div>
+    </div>
+
+    <div class="block">
+        2. Ty ______ w domu.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jestem</option>
+            <option>jesteś</option>
+            <option>jest</option>
+        </select>
+        <div class="answer">✔ jesteś</div>
+    </div>
+
+    <div class="block">
+        3. Ona ______ nauczycielką.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jest</option>
+            <option>jesteś</option>
+            <option>jesteśmy</option>
+        </select>
+        <div class="answer">✔ jest</div>
+    </div>
+
+    <div class="block">
+        4. My ______ w szkole.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jesteśmy</option>
+            <option>jestem</option>
+            <option>jest</option>
+        </select>
+        <div class="answer">✔ jesteśmy</div>
+    </div>
+
+    <div class="block">
+        5. Wy ______ w Polsce.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jesteście</option>
+            <option>jestem</option>
+            <option>jest</option>
+        </select>
+        <div class="answer">✔ jesteście</div>
+    </div>
+
+    <div class="block">
+        6. Oni ______ w pracy.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>są</option>
+            <option>jestem</option>
+            <option>jesteś</option>
+        </select>
+        <div class="answer">✔ są</div>
+    </div>
+
+    <div class="block">
+        7. Ja ______ w domu.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jestem</option>
+            <option>jesteś</option>
+            <option>jest</option>
+        </select>
+        <div class="answer">✔ jestem</div>
+    </div>
+
+    <div class="block">
+        8. On ______ lekarzem.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jest</option>
+            <option>jesteś</option>
+            <option>jesteśmy</option>
+        </select>
+        <div class="answer">✔ jest</div>
+    </div>
+
+    <div class="block">
+        9. My ______ przyjaciółmi.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jesteśmy</option>
+            <option>jestem</option>
+            <option>jest</option>
+        </select>
+        <div class="answer">✔ jesteśmy</div>
+    </div>
+
+    <div class="block">
+        10. Ty ______ studentem.
+        <br><br>
+        <select>
+            <option>-- wybierz --</option>
+            <option>jesteś</option>
+            <option>jestem</option>
+            <option>jesteśmy</option>
+        </select>
+        <div class="answer">✔ jesteś</div>
+    </div>
+
+    <button onclick="showAnswers()">Pokaż odpowiedzi</button>
+
+    <div class="nav">
+        <a href="lesson9.html">← Назад</a>
+        <a href="lesson13.html">Далі →</a>
+    </div>
+
+    <script>
+        function showAnswers() {
+            let answers = document.querySelectorAll('.answer');
+            answers.forEach(a => a.style.display = 'block');
+        }
+    </script>
+
+</body>
+</html>
